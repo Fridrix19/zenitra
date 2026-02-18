@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style3.css">
+    <link rel="stylesheet" href="./stylehead.css">
+    <title>ZENITHRA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+        <link rel="icon" href="assets/images/logo2.png" type="image/png">
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <div class="headd">
+                <a href="./index.html"><div class="headlogo">
+                    <img src="./svg/mianlogo.svg" alt="">
+                </div></a>
+                <div class="headtext">
+                    <a href="./index.html">
+                        <p>Main</p>
+                    </a>
+                    <a href="./index2.html">
+                        <p>Token</p>
+                    </a>
+                    <a href="./index3.html">
+                        <p>Roadmap</p>
+                    </a>
+
+
+                    <div class="dropdown">
+                        <a href="#">
+                            <p>Community</p>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="#">Discord</a>
+                            <a href="#">Telegram</a>
+                            <a href="#">Medium</a>
+                            <a href="#">Ambasador</a>
+                        </div>
+                    </div>
+
+
+                    <div class="dropdown">
+                        <a href="#">
+                            <p>Resources</p>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="#">Careers</a>
+                            <a href="#">Github</a>
+                            <a href="#">Documentation</a>
+                            <a href="#">Contact us</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="headbutton">
+                    <a href=""><img src="./svg/headbtn.svg" alt=""></a>
+                </div>
+                <div class="headbutton1">
+                    <img src="./svg/headbtn.svg" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="hm">
+            <div class="headmobile">
+                <div class="headlogo">
+                    <img src="./svg/mianlogo.svg" alt="Logo">
+                </div>
+                <div class="burger-icon" onclick="toggleMenu()">&#9776;</div>
+            </div>
+
+            <!-- Затемнение фона -->
+            <div class="overlay" onclick="toggleMenu()"></div>
+
+            <!-- Выдвижное меню (теперь с подменю) -->
+            <div class="menu-slide" id="mobileMenu">
+                <span class="close-btn" onclick="toggleMenu()">&times;</span>
+                <a href="./index.html">Main</a>
+                <a href="./index2.html">Token</a>
+                <a href="./index3.html">Roadmap</a>
+
+                <!-- Community с выпадающим списком -->
+                <div class="dropdown-mobile">
+                    <a href="javascript:void(0);" onclick="toggleDropdown('community-menu')">Community ▼</a>
+                    <div class="dropdown-content" id="community-menu">
+                        <a href="#">Discord</a>
+                            <a href="#">Telegram</a>
+                            <a href="#">Medium</a>
+                            <a href="#">Ambasador</a>
+                    </div>
+                </div>
+
+                <!-- Resources с выпадающим списком -->
+                <div class="dropdown-mobile">
+                    <a href="javascript:void(0);" onclick="toggleDropdown('Resources-menu')">Resources ▼</a>
+                    <div class="dropdown-content" id="Resources-menu">
+                        <a href="#">Careers</a>
+                        <a href="#">Github</a>
+                        <a href="#">Documentation</a>
+                        <a href="#">Contact us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="main1">
+        <div class="maincontent1">
+            <div class="case1">
+                <div class="case11">
+                <h1>Roadmap</h1>
+                <div class="caseq1q4">
+                    <div class="q1">
+                        <div class="box1">
+                            <p>Q1</p>
+
+                        </div>
+                        <span>Market Research & Competitive Analysis</span>
+                        <span>Early Website Development</span>
+                        <span>Accelerator & Grant Applications</span>
+                        <span>Team Formation & Talent Acquisition</span>
+                        <span>MVP Development Planning</span>
+                    </div>
+                    <div class="caseright">
+                        <div class="q2">
+                            <div class="box1">
+                                <p>Q2</p>
+
+                            </div>
+                            <span>MVP Development Begins</span>
+                            <span>Prototype & Smart Contracts Development</span>
+                            <span>Investment Round & Fundraising Strategy</span>
+                            <span>Legal Structure & Compliance</span>
+                            <span>Team Expansion</span>
+
+                        </div>
+                    </div>
+                    <div class="qimg">
+
+                    </div>
+
+                    <div class="q3">
+                        <div class="box1">
+                            <p>Q3</p>
+                        </div>
+                        <span>Intensified Product Development</span>
+                        <span>Community Building & Marketing Strategy</span>
+                        <span>Strategic Partnerships</span>
+                        <span>Early NFT Collection Launch</span>
+                    </div>
+                    <div class="caseright">
+                        <div class="q4">
+                            <div class="box1">
+                                <p>Q4</p>
+
+                            </div>
+                            <span>Intensified Product Development</span>
+                            <span>Audi & Security Measures</span>
+                            <span>First Beta Test for NFT Holders</span>
+                        </div>
+                    </div>
+
+                </div></div>
+            </div>
+            <div class="case22">
+            <div class="case2">
+                <h1>Roadmap BREAKDOWN</h1>
+                <div class="caserm">
+                    <div class="casermq1">
+                        <h2>Q1: Foundation & Strategic Positioning</h2>
+                        <div class="q1grid">
+
+
+                            <div class="div1"><span>/Market Research & Competitive Analysis/</span></div>
+                            <div class="div2"><span>/Early Website Development/</span></div>
+                            <div class="div3">Conducting an in-depth analysis of the Web3 gaming industry to identify
+                                market gaps, player needs, and competitor strengths and weaknesses. This research will
+                                shape Zenithra’s unique value proposition
+                                and strategic direction</div>
+                            <div class="div4">Launching an official website as the central hub for community engagement,
+                                investor outreach, and brand awareness. This includes
+                                a sleek design and interactive elements showcasing Zenithra’s vision
+                                and Roadmap.</div>
+                            <div class="div5"><span>/Accelerator & Grant Applications/</span></div>
+                            <div class="div6"><span>/Team Formation & Talent Acquisition/</span></div>
+                            <div class="div7">Securing initial funding through blockchain grants. Applying for
+                                industry-leading programs to obtain capital, strategic partnerships,
+                                and ecosystem suppo</div>
+                            <div class="div8">Assembling a world-class team of blockchain engineers, AI specialists,
+                                game developers, and designers to drive the project forward. Prioritizing experienced
+                                hires from the Web3 and gaming industries
+                                to ensure high-quality execution.
+                            </div>
+                            <div class="div9"><span>/MVP Development Planning/</span></div>
+                            <div class="div10"></div>
+                            <div class="div11">Structuring a clear development Roadmap, outlining key milestones,
+                                and defining the core mechanics of the game. This includes designing blockchain
+                                integration, AI-powered gameplay, and an engaging
+                                user experience.</div>
+                            <div class="div12"></div>
+
+
+                        </div>
+                    </div>
+                    <div class="casermq2">
+                        <h2>Q2: Core Development & Infrastructure</h2>
+                        <div class="q2grid">
+
+
+                            <div class="div1"><span>/MVP Development Begins/</span></div>
+                            <div class="div2"><span>/Prototype & Smart Contracts Development/</span></div>
+                            <div class="div3">The core development of Zenithra officially starts, focusing
+                                on foundational game mechanics, blockchain integration and AI-driven systems. This phase
+                                is about building the core infrastructure that
+                                will power the game.</div>
+                            <div class="div4"> Deployment of early smart contracts governing NFT assets, in-game
+                                economy, and player ownership systems. Testing the interoperability
+                                of contracts and ensuring security before moving to larger-scale deployment.</div>
+                            <div class="div5"><span>/Investment Round & Fundraising Strategy/</span></div>
+                            <div class="div6"><span>/Legal Structure & Compliance/</span></div>
+                            <div class="div7">
+                                Engaging with strategic investors to secure funding for the next phase of development.
+                                Preparing detailed investment materials, showcasing
+                                the prototype, and refining the long-term business model.</div>
+                            <div class="div8">Registering the company in a crypto-friendly jurisdiction, securing
+                                intellectual property rights, and ensuring compliance with international blockchain
+                                gaming regulations.
+                            </div>
+                            <div class="div9"><span>/Team Expansion/</span></div>
+                            <div class="div10"></div>
+                            <div class="div11">
+                                Growing the team by hiring additional engineers, game developers, UI/UX designers and
+                                marketing specialists to accelerate the development process and prepare for wider
+                                adoption.</div>
+                            <div class="div12"></div>
+
+
+                        </div>
+                    </div>
+                    <div class="casermq3">
+                        <h2>Q3: Ecosystem Growth & Community Expansion</h2>
+                        <div class="q3grid">
+
+
+                            <div class="div1"><span>/Intensified Product Development/</span></div>
+                            <div class="div2"><span>/Community Building & Marketing Strategy/</span></div>
+                            <div class="div3">Expanding game mechanics, improving AI functionalities, and integrating
+                                additional smart contract layers for enhanced gameplay. Optimizing network performance
+                                for scalability and transaction efficiency.</div>
+                            <div class="div4"> Leveraging social media, partnerships with influencers, and interactive
+                                events. Introducing community-driven initiatives, such as ambassador programs and
+                                content creator partnerships.</div>
+                            <div class="div5"><span>/Strategic Partnerships/</span></div>
+                            <div class="div6"><span>/Early NFT Collection Launch/</span></div>
+                            <div class="div7">
+                                Collaborating with web-3 companies, gaming studios, and blockchain networks to enhance
+                                cross-platform integration. These partnerships will strengthen Zenithra’s credibility
+                                and expand its reach
+                                in the Web3 ecosystem.</div>
+                            <div class="div8">
+                                Introducing an exclusive Genesis NFT collection, offering early supporters premium
+                                in-game assets, special access to events, and additional utilities. This launch will
+                                serve
+                                as a key community-building event.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="casermq4">
+                        <h2>Q3: Ecosystem Growth & Community Expansion</h2>
+                        <div class="q4grid">
+
+
+                            <div class="div1"><span>/Intensified Product Development/</span></div>
+                            <div class="div2"><span>/Audit & Security Measure/</span></div>
+                            <div class="div3">Refining all aspects of the game, including UI/UX, gameplay mechanics, blockchain interactions, and economic balancing. Ensuring the system 
+                                is robust, scalable, and user-friendly.</div>
+                            <div class="div4"> 
+                                Conducting full-scale smart contract audits, stress testing, 
+                                and vulnerability assessments to guarantee maximum security. Engaging third-party security firms to validate code integrity and prevent potential exploits.</div>
+                            <div class="div5"><span>/Strategic Partnerships/</span></div>
+                            <div class="div6"><span></span></div>
+                            <div class="div7">
+                                Collaborating with web-3 companies, gaming studios, and blockchain networks to enhance
+                                cross-platform integration. These partnerships will strengthen Zenithra’s credibility
+                                and expand its reach
+                                in the Web3 ecosystem.</div>
+                            <div class="div8">
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div></div>
+        </div>
+    </div>
+    <div class="stay">
+        <p>STAY AHEAD WITH ZENITHRA</p>
+    </div>
+    <div class="comform">
+        <div class="rectangle-82">
+            <div class="empty-83">
+                <div class="rectangle-84">
+                    <input type="text" class="type-text-input" placeholder="Type text..">
+                </div>
+                <div class="rectangle-85" id="submit-button">
+                    <span class="join-waitlist">Join the Waitlist</span>
+                </div>
+                <div class="empty-833"></div>
+            </div>
+        </div>
+
+
+        <div class="notification-container" id="notification-container"></div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="footercontent">
+                <div class="f1">
+                    <p>Community</p>
+                    <a href="">Telegram</a>
+                    <a href="">Discord</a>
+                    <a href="">Medium</a>
+                    <a href="">Ambasador</a>
+                </div>
+                <div class="f2">
+                    <p>Resources</p>
+                    <a href="">Careers</a>
+                    <a href="">Github</a>
+                    <a href="">Documentation</a>
+                    <a href="">Contact Us</a>
+                </div>
+                <div class="f3">
+                    <p>Main</p>
+                    <a href="./index.html">Back</a>
+
+                </div>
+                <div class="f4">
+                    <p>Roadmap</p>
+                    <a href="./index3.html">More Info</a>
+
+                </div>
+
+
+            </div>
+            <div class="underfooter">
+                <p>© 2025 Zenithra. All Rights Reserved.</p>
+            </div>
+        </div>
+
+    </footer>
+    <script>
+
+        function toggleMenu() {
+            var menu = document.getElementById('mobileMenu');
+            var overlay = document.querySelector('.overlay');
+
+            if (menu.classList.contains('active')) {
+                menu.classList.remove('active');
+                overlay.style.display = "none";
+            } else {
+                menu.classList.add('active');
+                overlay.style.display = "block";
+            }
+        }
+
+        // Функция для открытия/закрытия подменю
+        function toggleDropdown(menuId) {
+            var menu = document.getElementById(menuId);
+
+            // Закрываем все открытые подменю
+            document.querySelectorAll('.dropdown-content').forEach(function (item) {
+                if (item.id !== menuId) {
+                    item.classList.remove('active');
+                }
+            });
+
+            // Переключаем класс active для текущего меню
+            menu.classList.toggle('active');
+        }
+
+    </script>
+
+    <script>
+        document.getElementById('submit-button').addEventListener('click', function (event) {
+            event.preventDefault();
+            const inputField = document.querySelector('.type-text-input');
+            const inputValue = inputField.value.trim();
+
+            if (inputValue !== '') {
+                addNotification('Successfully sent');
+                inputField.value = '';
+
+                // Якорь для backend
+                // fetch('/your-backend-endpoint', {
+                //   method: 'POST',
+                //   body: JSON.stringify({ input: inputValue }),
+                //   headers: {
+                //     'Content-Type': 'application/json'
+                //   }
+                // }).then(response => response.json()).then(data => console.log(data));
+            }
+        });
+
+        function addNotification(message) {
+            const container = document.getElementById('notification-container');
+
+
+            const notification = document.createElement('div');
+            notification.classList.add('notification');
+            notification.innerHTML = `<span>${message}</span>`;
+
+
+            container.appendChild(notification);
+
+
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 10);
+
+
+            setTimeout(() => {
+                hideNotification(notification);
+            }, 5000);
+
+
+            if (container.children.length > 5) {
+                hideNotification(container.firstChild);
+            }
+        }
+
+        function hideNotification(notification) {
+            notification.classList.remove('show');
+            notification.classList.add('hide');
+
+
+            setTimeout(() => {
+                if (notification.parentElement) {
+                    notification.parentElement.removeChild(notification);
+                }
+            }, 500);
+        }
+    </script>
+
+
+</body>
+
+</html>

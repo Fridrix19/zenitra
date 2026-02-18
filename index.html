@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./stylehead.css">
+    <title>ZENITHRA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sometype+Mono:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+        <link rel="icon" href="assets/images/logo2.png" type="image/png">
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <div class="headd">
+                <a href="./index.html"><div class="headlogo">
+                    <img src="./svg/mianlogo.svg" alt="">
+                </div></a>
+                <div class="headtext">
+                    <a href="./index.html">
+                        <p>Main</p>
+                    </a>
+                    <a href="./index2.html">
+                        <p>Token</p>
+                    </a>
+                    <a href="./index3.html">
+                        <p>Roadmap</p>
+                    </a>
+
+
+                    <div class="dropdown">
+                        <a href="#">
+                            <p>Community</p>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="#">Discord</a>
+                            <a href="#">Telegram</a>
+                            <a href="#">Medium</a>
+                            <a href="#">Ambasador</a>
+                        </div>
+                    </div>
+
+
+                    <div class="dropdown">
+                        <a href="#">
+                            <p>Resources</p>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="#">Careers</a>
+                            <a href="#">Github</a>
+                            <a href="#">Documentation</a>
+                            <a href="#">Contact us</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="headbutton">
+                    <img src="./svg/headbtn.svg" alt="">
+                </div>
+                <div class="headbutton1">
+                    <img src="./svg/headbtn.svg" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="hm">
+            <div class="headmobile">
+                <div class="headlogo">
+                    <img src="./svg/mianlogo.svg" alt="Logo">
+                </div>
+                <div class="burger-icon" onclick="toggleMenu()">&#9776;</div>
+            </div>
+
+            <!-- Затемнение фона -->
+            <div class="overlay" onclick="toggleMenu()"></div>
+
+            <!-- Выдвижное меню (теперь с подменю) -->
+            <div class="menu-slide" id="mobileMenu">
+                <span class="close-btn" onclick="toggleMenu()">&times;</span>
+                <a href="./index.html">Main</a>
+                <a href="./index2.html">Token</a>
+                <a href="./index3.html">Roadmap</a>
+
+                <!-- Community с выпадающим списком -->
+                <div class="dropdown-mobile">
+                    <a href="javascript:void(0);" onclick="toggleDropdown('community-menu')">Community ▼</a>
+                    <div class="dropdown-content" id="community-menu">
+                        <a href="#">Discord</a>
+                            <a href="#">Telegram</a>
+                            <a href="#">Medium</a>
+                            <a href="#">Ambasador</a>
+                    </div>
+                </div>
+
+                <!-- Resources с выпадающим списком -->
+                <div class="dropdown-mobile">
+                    <a href="javascript:void(0);" onclick="toggleDropdown('Resources-menu')">Resources ▼</a>
+                    <div class="dropdown-content" id="Resources-menu">
+                        <a href="#">Careers</a>
+                        <a href="#">Github</a>
+                        <a href="#">Documentation</a>
+                        <a href="#">Contact us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="main">
+        <div class="maincontetnt1">
+            <h1>Zenithra</h1>
+            <h2>The Power of Reality</h2>
+            <div class="btn">
+                <a href="">
+                    <div class="btn1">Play Now</div>
+                </a>
+                <a href="">
+                    <div class="btn2">Learn More</div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="main2">
+        <div class="maincontetnt2">
+            <div class="img1 "><img class="levitate" src="./svg/z1.svg"alt=""></div>
+            <div class="contenttxt">
+                <h1>ABOUT <br><span>ZENITHRA</span></h1>
+                <p>Zenithra is a next-generation metaverse powered <br>
+                    by Unreal Engine 5 and blockchain, offering <br>
+                    a photorealistic virtual world where users <br>
+                    can explore, own, and earn through NFT-based <br>
+                    assets and interactive gameplay</p>
+                <a href=""><div class="btn3">ABOUT</div></a>
+            </div>
+        </div>
+    </div>
+    <div class="main3">
+        <div class="maincontent3" >
+            <h1>Key Features</h1>
+            <div class="conentkey">
+                <div class="ul">
+                    <div class="il1">
+                        <div class="rec"></div>
+                        <p>True Digital Ownership</p>
+                    </div>
+                    <div class="il1">
+                        <div class="rec"></div>
+                        <p>Decentralized Economy</p>
+                    </div>
+                    <div class="il1">
+                        <div class="rec"></div>
+                        <p>Seamless Social Interaction</p>
+                    </div>
+                    <div class="il1">
+                        <div class="rec"></div>
+                        <p>Community-Driven Governance</p>
+                    </div>
+                </div><div class="liner"> <img src="./svg/liner.svg" alt=""></div>
+            </div>
+        </div>
+    </div>
+    <div class="main4">
+        <div class="maincontent4">
+            <h1>Roadmap</h1>
+            
+            <div class="content4">
+                <div class="cn1">
+                    <div class="c1"></div>
+                    <div class="c2 q1">Q1</div>
+                    <div class="c3 e2">
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Market Research & Competitive
+                                Analysis</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Early Website Development</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>MVP Development Planning</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Accelerator & Grant Applications</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Team Formation & Talent
+                                Acquisition</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>MVP Development Planning</p>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="cn1">
+                    <div class="c11"></div>
+                    <div class="c2 q2">Q2</div>
+                    <div class="c3 e2">
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>MVP Development Completion</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Legal Structuring and Compliance</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Investment Round & Fundraising
+                                Strategy</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Team Expansion</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Prototype & Smart Contracts
+                                Development</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cn1">
+                    <div class="c12"></div>
+                    <div class="c2 q3">Q3</div>
+                    <div class="c3 e2">
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Strategic Partnerships</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Intensified Product Development</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Early NFT Collection Launch</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Community Building & Marketing
+                                Strategy</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cn1">
+                    <div class="c13"></div>
+                    <div class="c2 q4">Q4</div>
+                    <div class="c3 e2">
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Intensified Product 
+                                Developmen</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>First Beta Test 
+                                for NFT Holders</p>
+                        </div>
+                        <div class="c3c">
+                            <div class="rec"></div>
+                            <p>Audi & Security Measures</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="roadp"><a href="./index3.html"><p>Roadmap info...</p></a></div>
+           
+        </div>
+    </div>
+    <div class="main5">
+        <div class="maincontent5">
+            <h1>TOKEN</h1>
+            <div class="content5t">
+                <div class="c5t"><p>Token is the foundation of the Zenithra ecosystem, providing users with the power to shape the metaverse through governance and rewards. As a core utility token, $ZNT unlocks exclusive opportunities, fosters engagement, and enhances the overall experience within the virtual world.</p></div>
+                <div class="img5"><img src="./svg/z5.svg" alt="" class="levitate"></div>
+            </div>
+        </div>
+    </div>
+    <div class="main6">
+        <div class="maincontent6">
+            <h1>Community</h1>
+            <div class="contmain6">
+            <div class="social"><img src="./svg/social11.png" alt=""></div>
+            <div class="social"><img src="./svg/social2.svg" alt=""></div>
+            <div class="social"><img src="./svg/social3.svg" alt=""></div>
+            <div class="social"><img src="./svg/social4.svg" alt=""></div>
+            <a href=""><div class="btn">Explore</div></a>
+            <a href=""><div class="btn">Explore</div></a>
+            <a href=""><div class="btn">Explore</div></a>
+            <a href=""><div class="btn">Explore</div></a>
+        </div>
+        </div>
+        
+    </div>
+
+    <div class="main6mobile">
+        <div class="maincontent6">
+            <h1>Community</h1>
+            <div class="contmain6">
+            <div class="social"><img src="./svg/social11.png" alt=""></div>
+            <a href=""><div class="btn">Explore</div></a>
+            <div class="social social1"><img src="./svg/social2.svg" alt=""></div>
+            <a href=""><div class="btn">Explore</div></a>
+            <div class="social social1"><img src="./svg/social3.svg" alt=""></div>
+            <a href=""><div class="btn">Explore</div></a>
+            <div class="social social1"><img src="./svg/social4.svg" alt=""></div>
+            <a href=""><div class="btn">Explore</div></a>
+        </div>
+        </div>
+        
+    </div>
+
+    <div class="stay">
+        <p>STAY AHEAD WITH ZENITHRA</p>
+    </div>
+    <div class="comform">
+        <div class="rectangle-82">
+            <div class="empty-83">
+                <div class="rectangle-84">
+                    <input type="text" class="type-text-input" placeholder="Type text..">
+                </div>
+                <div class="rectangle-85" id="submit-button">
+                    <span class="join-waitlist">Join the Waitlist</span>
+                </div>
+                <div class="empty-833"></div>
+            </div>
+        </div>
+
+
+        <div class="notification-container" id="notification-container"></div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="footercontent">
+                <div class="f1">
+                    <p>Community</p>
+                    <a href="">Telegram</a>
+                    <a href="">Discord</a>
+                    <a href="">Medium</a>
+                    <a href="">Ambasador</a>
+                </div>
+                <div class="f2">
+                    <p>Resources</p>
+                    <a href="">Careers</a>
+                    <a href="">Github</a>
+                    <a href="">Documentation</a>
+                    <a href="">Contact Us</a>
+                </div>
+                <div class="f3">
+                    <p>Main</p>
+                    <a href="./index.html">Back</a>
+
+                </div>
+                <div class="f4">
+                    <p>Roadmap</p>
+                    <a href="./index3.html">More Info</a>
+
+                </div>
+
+
+            </div>
+            <div class="underfooter">
+                <p>© 2025 Zenithra. All Rights Reserved.</p>
+            </div>
+        </div>
+
+    </footer>
+    <script>
+
+        function toggleMenu() {
+            var menu = document.getElementById('mobileMenu');
+            var overlay = document.querySelector('.overlay');
+
+            if (menu.classList.contains('active')) {
+                menu.classList.remove('active');
+                overlay.style.display = "none";
+            } else {
+                menu.classList.add('active');
+                overlay.style.display = "block";
+            }
+        }
+
+        // Функция для открытия/закрытия подменю
+        function toggleDropdown(menuId) {
+            var menu = document.getElementById(menuId);
+
+            // Закрываем все открытые подменю
+            document.querySelectorAll('.dropdown-content').forEach(function (item) {
+                if (item.id !== menuId) {
+                    item.classList.remove('active');
+                }
+            });
+
+            // Переключаем класс active для текущего меню
+            menu.classList.toggle('active');
+        }
+
+    </script>
+
+    <script>
+        document.getElementById('submit-button').addEventListener('click', function (event) {
+            event.preventDefault();
+            const inputField = document.querySelector('.type-text-input');
+            const inputValue = inputField.value.trim();
+
+            if (inputValue !== '') {
+                addNotification('Successfully sent');
+                inputField.value = '';
+
+                // Якорь для backend
+                // fetch('/your-backend-endpoint', {
+                //   method: 'POST',
+                //   body: JSON.stringify({ input: inputValue }),
+                //   headers: {
+                //     'Content-Type': 'application/json'
+                //   }
+                // }).then(response => response.json()).then(data => console.log(data));
+            }
+        });
+
+        function addNotification(message) {
+            const container = document.getElementById('notification-container');
+
+
+            const notification = document.createElement('div');
+            notification.classList.add('notification');
+            notification.innerHTML = `<span>${message}</span>`;
+
+
+            container.appendChild(notification);
+
+
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 10);
+
+
+            setTimeout(() => {
+                hideNotification(notification);
+            }, 5000);
+
+
+            if (container.children.length > 5) {
+                hideNotification(container.firstChild);
+            }
+        }
+
+        function hideNotification(notification) {
+            notification.classList.remove('show');
+            notification.classList.add('hide');
+
+
+            setTimeout(() => {
+                if (notification.parentElement) {
+                    notification.parentElement.removeChild(notification);
+                }
+            }, 500);
+        }
+
+        
+    </script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+    const elements = document.querySelectorAll(".q1, .q2, .q3, .q4");
+
+    elements.forEach(el => {
+        setInterval(() => {
+            createTrail(el);
+        }, 100); // Частота появления следа
+    });
+
+    function createTrail(element) {
+        const trail = document.createElement("span");
+        trail.textContent = element.textContent;
+        trail.classList.add("ghost");
+
+        // Получаем текущую позицию текста
+        const rect = element.getBoundingClientRect();
+        trail.style.left = `${rect.left + window.scrollX}px`;
+        trail.style.top = `${rect.top + window.scrollY}px`;
+
+        // Добавляем в body
+        document.body.appendChild(trail);
+
+        // Постепенное исчезновение следа
+        setTimeout(() => {
+            trail.style.opacity = "0";
+        }, 100);
+
+        // Удаляем след через 1 секунду
+        setTimeout(() => {
+            trail.remove();
+        }, 1000);
+    }
+});
+
+</script>
+
+</body>
+
+</html>
